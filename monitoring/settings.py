@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -43,6 +44,7 @@ INSTALLED_APPS = [
     'rest_framework_simplejwt',
     'cost',
     'resource',
+    'operational_delay',
 
 ]
 
@@ -150,3 +152,6 @@ SIMPLE_JWT = {
 }
 
 AUTH_USER_MODEL = 'users.User'
+
+# SiteOps Platform configuration
+SITEOPS_PLATFORM_BASE_URL = os.environ.get('SITEOPS_PLATFORM_BASE_URL', '')
