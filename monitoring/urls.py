@@ -11,5 +11,5 @@ urlpatterns = [
     path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
     path('api/', include('users.urls')),
     path('cost/', include('cost.urls')),
-
+    path('schedule/', include('schedule.urls')),
 ]
